@@ -43,6 +43,19 @@ const SUFFIX = [
   "instagram.com", "cdninstagram.com", "facebook.com", "fbcdn.net", "fb.com", "messenger.com", "threads.net", "fb.me", "facebook.net", "fbcdn.com", "instagr.am", "igcdn.com", "cms-twdigitalassets.com",
   "gemini.google.com", "aistudio.google.com", "generativelanguage.googleapis.com", "ai.google.dev", "notebooklm.google.com",
   "grok.com", "x.ai", "perplexity.ai", "poe.com", "character.ai", "copilot.microsoft.com", "bing.com", "perplexity.com", "pplx.ai", "poecdn.net", "copilot.com", "githubcopilot.com", "cursor.com", "cursor.sh", "midjourney.com", "suno.com", "suno.ai", "huggingface.co", "mistral.ai", "cohere.com", "groq.com", "deepmind.google", "generativeai.google", "ai.meta.com", "searchgpt.com",
+  // Reddit / Discord / PayPal / 流媒体 / 电商 / 社交
+  "reddit.com", "redd.it", "redditstatic.com", "redditmedia.com",
+  "discord.com", "discordapp.com", "discord.gg", "discord.media", "discordcdn.com",
+  "paypal.com", "paypalobjects.com",
+  "netflix.com", "nflxvideo.net", "nflximg.net", "nflxext.com", "nflxso.net",
+  "disneyplus.com", "dssott.com", "bamgrid.com",
+  "amazon.com", "media-amazon.com", "ssl-images-amazon.com",
+  "ebay.com", "ebayimg.com", "ebaystatic.com",
+  "steampowered.com", "steamcommunity.com", "steamstatic.com", "steamusercontent.com",
+  "spotify.com", "scdn.co", "spotifycdn.com",
+  "linkedin.com", "licdn.com",
+  "whatsapp.com", "whatsapp.net",
+  "telegram.org", "t.me",
   // 监控 / 风控 / 验证 / 支付
   "sentry.io", "datadoghq.com", "growthbook.io", "usefathom.com", "segment.io",
   "siftscience.com", "hcaptcha.com", "challenges.cloudflare.com",
@@ -55,7 +68,7 @@ const SUFFIX = [
   "webshare.io", "ipinfo.io",
 ];
 
-const KEYWORD = ["anthropic", "claude", "browser-intake", "openai", "chatgpt", "muse", "tiktok", "instagram", "facebook", "twitter", "twimg", "fbcdn", "gemini", "grok", "perplexity"];
+const KEYWORD = ["anthropic", "claude", "browser-intake", "openai", "chatgpt", "muse", "tiktok", "instagram", "facebook", "twitter", "twimg", "fbcdn", "gemini", "grok", "perplexity", "reddit", "discord", "paypal", "netflix", "spotify", "linkedin", "whatsapp", "telegram"];
 
 const PROCESS = [
   "com.anthropic.claude",                 // Claude 安卓 App
@@ -67,6 +80,17 @@ const PROCESS = [
   "com.google.android.apps.bard", // Gemini 安卓 App
   "com.android.vending",                  // Google Play
   "com.google.android.apps.walletnfcrel", // Google Wallet
+  "com.reddit.frontpage", // Reddit 论坛安卓 App
+  "com.discord", // Discord 聊天安卓 App
+  "com.paypal.android.p2pmobile", // PayPal 支付安卓 App
+  "com.netflix.mediaclient", // Netflix 流媒体安卓 App
+  "com.disney.disneyplus", // Disney+ 流媒体安卓 App
+  "com.amazon.mShop.android.shopping", // Amazon 购物安卓 App
+  "com.ebay.mobile", // eBay 电商安卓 App
+  "com.spotify.music", // Spotify 音乐安卓 App
+  "com.linkedin.android", // LinkedIn 领英安卓 App
+  "com.whatsapp", // WhatsApp 聊天安卓 App
+  "org.telegram.messenger", // Telegram 聊天安卓 App
 ];
 
 // 找机场的主选择组：最后一条 MATCH 规则指向的组 → 第一个 select 组
