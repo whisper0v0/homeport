@@ -38,6 +38,7 @@ const SUFFIX = [
   "chatbotclaude.com", "claudepages.dev", "claudestudio.com", "yoti.com", "statsigapi.net",
   "openai.com", "chatgpt.com", "chat.com", "sora.com", "openai.org", "oaistatic.com", "oaiusercontent.com", "oaistatsig.com", "chatgpt.site", "crixet.com", "chatgpt.livekit.cloud", "turn.livekit.cloud", "client-api.arkoselabs.com", "openai-api.arkoselabs.com", "openai.com.cdn.cloudflare.net",
   "muse.ai", "meta.ai", "metaaiusercontent.com", "metademolab.com", "llama.com",
+  "tiktok.com", "tiktokv.com", "tiktokcdn.com", "byteoversea.com", "musical.ly", "ibytedtos.com", "ipstatp.com", "ttwstatic.com",
   // 监控 / 风控 / 验证 / 支付
   "sentry.io", "datadoghq.com", "growthbook.io", "usefathom.com", "segment.io",
   "siftscience.com", "hcaptcha.com", "challenges.cloudflare.com",
@@ -50,11 +51,12 @@ const SUFFIX = [
   "webshare.io", "ipinfo.io",
 ];
 
-const KEYWORD = ["anthropic", "claude", "browser-intake", "openai", "chatgpt", "muse"];
+const KEYWORD = ["anthropic", "claude", "browser-intake", "openai", "chatgpt", "muse", "tiktok"];
 
 const PROCESS = [
   "com.anthropic.claude",                 // Claude 安卓 App
   "com.facebook.aura", // Muse 安卓 App
+  "com.zhiliaoapp.musically", // TikTok 安卓 App
   "com.android.vending",                  // Google Play
   "com.google.android.apps.walletnfcrel", // Google Wallet
 ];
