@@ -42,7 +42,7 @@ const SUFFIX = [
   "x.com", "twitter.com", "twimg.com", "t.co",
   "instagram.com", "cdninstagram.com", "facebook.com", "fbcdn.net", "fb.com", "messenger.com", "threads.net", "fb.me", "facebook.net", "fbcdn.com", "instagr.am", "igcdn.com", "cms-twdigitalassets.com",
   "gemini.google.com", "aistudio.google.com", "generativelanguage.googleapis.com", "ai.google.dev", "notebooklm.google.com",
-  "grok.com", "x.ai", "perplexity.ai", "poe.com", "character.ai", "copilot.microsoft.com", "bing.com",
+  "grok.com", "x.ai", "perplexity.ai", "poe.com", "character.ai", "copilot.microsoft.com", "bing.com", "perplexity.com", "pplx.ai", "poecdn.net", "copilot.com", "githubcopilot.com", "cursor.com", "cursor.sh", "midjourney.com", "suno.com", "suno.ai", "huggingface.co", "mistral.ai", "cohere.com", "groq.com", "deepmind.google", "generativeai.google", "ai.meta.com", "searchgpt.com",
   // 监控 / 风控 / 验证 / 支付
   "sentry.io", "datadoghq.com", "growthbook.io", "usefathom.com", "segment.io",
   "siftscience.com", "hcaptcha.com", "challenges.cloudflare.com",
