@@ -38,7 +38,7 @@ const SUFFIX = [
   "chatbotclaude.com", "claudepages.dev", "claudestudio.com", "yoti.com", "statsigapi.net",
   "openai.com", "chatgpt.com", "chat.com", "sora.com", "openai.org", "oaistatic.com", "oaiusercontent.com", "oaistatsig.com", "chatgpt.site", "crixet.com", "chatgpt.livekit.cloud", "turn.livekit.cloud", "client-api.arkoselabs.com", "openai-api.arkoselabs.com", "openai.com.cdn.cloudflare.net",
   "muse.ai", "meta.ai", "metaaiusercontent.com", "metademolab.com", "llama.com",
-  "tiktok.com", "tiktokv.com", "tiktokcdn.com", "byteoversea.com", "musical.ly", "ibytedtos.com", "ipstatp.com", "ttwstatic.com",
+  "tiktok.com", "tiktokv.com", "tiktokcdn.com", "byteoversea.com", "musical.ly", "ibytedtos.com", "ipstatp.com", "ttwstatic.com", "tiktokcdn-us.com", "tiktokv.us", "tik-tokapi.com", "tiktokd.net", "tiktokd.org", "tiktokmusic.app", "muscdn.com", "ibyteimg.com", "isnssdk.com", "snssdk.com", "sgpstatp.com", "bytedapm.com", "byteintlapi.com", "ttwebview.com",
   // 监控 / 风控 / 验证 / 支付
   "sentry.io", "datadoghq.com", "growthbook.io", "usefathom.com", "segment.io",
   "siftscience.com", "hcaptcha.com", "challenges.cloudflare.com",
