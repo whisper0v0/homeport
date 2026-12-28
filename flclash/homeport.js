@@ -40,7 +40,7 @@ const SUFFIX = [
   "muse.ai", "meta.ai", "metaaiusercontent.com", "metademolab.com", "llama.com",
   "tiktok.com", "tiktokv.com", "tiktokcdn.com", "byteoversea.com", "musical.ly", "ibytedtos.com", "ipstatp.com", "ttwstatic.com", "tiktokcdn-us.com", "tiktokv.us", "tik-tokapi.com", "tiktokd.net", "tiktokd.org", "tiktokmusic.app", "muscdn.com", "ibyteimg.com", "isnssdk.com", "snssdk.com", "sgpstatp.com", "bytedapm.com", "byteintlapi.com", "ttwebview.com",
   "x.com", "twitter.com", "twimg.com", "t.co",
-  "instagram.com", "cdninstagram.com", "facebook.com", "fbcdn.net", "fb.com", "messenger.com", "threads.net",
+  "instagram.com", "cdninstagram.com", "facebook.com", "fbcdn.net", "fb.com", "messenger.com", "threads.net", "fb.me", "facebook.net", "fbcdn.com", "instagr.am", "igcdn.com", "cms-twdigitalassets.com",
   // 监控 / 风控 / 验证 / 支付
   "sentry.io", "datadoghq.com", "growthbook.io", "usefathom.com", "segment.io",
   "siftscience.com", "hcaptcha.com", "challenges.cloudflare.com",
@@ -53,7 +53,7 @@ const SUFFIX = [
   "webshare.io", "ipinfo.io",
 ];
 
-const KEYWORD = ["anthropic", "claude", "browser-intake", "openai", "chatgpt", "muse", "tiktok", "instagram", "facebook"];
+const KEYWORD = ["anthropic", "claude", "browser-intake", "openai", "chatgpt", "muse", "tiktok", "instagram", "facebook", "twitter", "twimg", "fbcdn"];
 
 const PROCESS = [
   "com.anthropic.claude",                 // Claude 安卓 App
