@@ -36,6 +36,7 @@ const SUFFIX = [
   "anthropic-com.ghost.io", "anthropic.com.cdn.cloudflare.net", "claude.dev", "claude.site",
   "claudeacademy.com", "claude.new", "ant.dev", "anthropic.team", "antspace.dev",
   "chatbotclaude.com", "claudepages.dev", "claudestudio.com", "yoti.com", "statsigapi.net",
+  "openai.com", "chatgpt.com", "chat.com", "sora.com", "openai.org", "oaistatic.com", "oaiusercontent.com", "oaistatsig.com", "chatgpt.site", "crixet.com", "chatgpt.livekit.cloud", "turn.livekit.cloud", "client-api.arkoselabs.com", "openai-api.arkoselabs.com", "openai.com.cdn.cloudflare.net",
   // 监控 / 风控 / 验证 / 支付
   "sentry.io", "datadoghq.com", "growthbook.io", "usefathom.com", "segment.io",
   "siftscience.com", "hcaptcha.com", "challenges.cloudflare.com",
@@ -48,7 +49,7 @@ const SUFFIX = [
   "webshare.io", "ipinfo.io",
 ];
 
-const KEYWORD = ["anthropic", "claude", "browser-intake"];
+const KEYWORD = ["anthropic", "claude", "browser-intake", "openai", "chatgpt"];
 
 const PROCESS = [
   "com.anthropic.claude",                 // Claude 安卓 App
