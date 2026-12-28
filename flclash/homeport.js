@@ -41,6 +41,8 @@ const SUFFIX = [
   "tiktok.com", "tiktokv.com", "tiktokcdn.com", "byteoversea.com", "musical.ly", "ibytedtos.com", "ipstatp.com", "ttwstatic.com", "tiktokcdn-us.com", "tiktokv.us", "tik-tokapi.com", "tiktokd.net", "tiktokd.org", "tiktokmusic.app", "muscdn.com", "ibyteimg.com", "isnssdk.com", "snssdk.com", "sgpstatp.com", "bytedapm.com", "byteintlapi.com", "ttwebview.com",
   "x.com", "twitter.com", "twimg.com", "t.co",
   "instagram.com", "cdninstagram.com", "facebook.com", "fbcdn.net", "fb.com", "messenger.com", "threads.net", "fb.me", "facebook.net", "fbcdn.com", "instagr.am", "igcdn.com", "cms-twdigitalassets.com",
+  "gemini.google.com", "aistudio.google.com", "generativelanguage.googleapis.com", "ai.google.dev", "notebooklm.google.com",
+  "grok.com", "x.ai", "perplexity.ai", "poe.com", "character.ai", "copilot.microsoft.com", "bing.com",
   // 监控 / 风控 / 验证 / 支付
   "sentry.io", "datadoghq.com", "growthbook.io", "usefathom.com", "segment.io",
   "siftscience.com", "hcaptcha.com", "challenges.cloudflare.com",
@@ -53,7 +55,7 @@ const SUFFIX = [
   "webshare.io", "ipinfo.io",
 ];
 
-const KEYWORD = ["anthropic", "claude", "browser-intake", "openai", "chatgpt", "muse", "tiktok", "instagram", "facebook", "twitter", "twimg", "fbcdn"];
+const KEYWORD = ["anthropic", "claude", "browser-intake", "openai", "chatgpt", "muse", "tiktok", "instagram", "facebook", "twitter", "twimg", "fbcdn", "gemini", "grok", "perplexity"];
 
 const PROCESS = [
   "com.anthropic.claude",                 // Claude 安卓 App
@@ -62,6 +64,7 @@ const PROCESS = [
   "com.twitter.android", // X 安卓 App
   "com.instagram.android", // Instagram 安卓 App
   "com.facebook.katana", // Facebook 安卓 App
+  "com.google.android.apps.bard", // Gemini 安卓 App
   "com.android.vending",                  // Google Play
   "com.google.android.apps.walletnfcrel", // Google Wallet
 ];
