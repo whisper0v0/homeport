@@ -165,6 +165,16 @@ function main(config, profileName) {
     }
   }
   const front = [];
+  // ===== 防 WebRTC 泄漏（拦截版）开始 =====
+  // 作用：网页会用 STUN 探测绕过代理问出你的真实 IP（规则模式下国内 STUN 服务器会被判直连）。
+  //       下面 4 条赶在订阅规则前面，把 STUN 探测端口和域名静默丢弃，真实 IP 就漏不出去。
+  // 影响：只影响网页版语音/视频通话（如 Discord 网页版、Google Meet）；软件版通话、普通上网不受影响。
+  // 不想要了：把下面 4 行 front.push 全部注释掉（每行行首加 //），或把这一整段删掉即可。
+  front.push("AND,((NETWORK,UDP),(DST-PORT,3478)),REJECT-DROP");
+  front.push("AND,((NETWORK,UDP),(DST-PORT,5349)),REJECT-DROP");
+  front.push("AND,((NETWORK,UDP),(DST-PORT,19302-19309)),REJECT-DROP");
+  front.push("DOMAIN-KEYWORD,stun,REJECT-DROP");
+  // ===== 防 WebRTC 泄漏（拦截版）结束 =====
   function route(condition, extra) {
     const suffix = extra || "";
     // Webshare 两种协议均不承载 UDP。阻止 UDP 从后续订阅规则绕出，包括 QUIC。
