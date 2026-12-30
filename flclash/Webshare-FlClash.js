@@ -23,7 +23,7 @@ const CORE = [
   "chatgpt.livekit.cloud","turn.livekit.cloud","openai-api.arkoselabs.com",
   "client-api.arkoselabs.com","oaistatsig.com","openaiapi-site.azureedge.net",
   "claudemcpclient.com","claude.new","claudeacademy.com",
-  "recaptcha.net","challenges.cloudflare.com","hcaptcha.com","ipinfo.io","webshare.io",
+  "recaptcha.net","challenges.cloudflare.com","hcaptcha.com","ipinfo.io","webshare.io","ping0.cc",
 ];
 
 const SUFFIX = [
@@ -65,7 +65,7 @@ const SUFFIX = [
   "google.com", "googleapis.com", "gstatic.com", "googleusercontent.com",
   "gmail.com", "recaptcha.net",
   // 出口 IP 检测
-  "webshare.io", "ipinfo.io",
+  "webshare.io", "ipinfo.io", "ping0.cc",
 ];
 
 const KEYWORD = ["anthropic", "claude", "browser-intake", "openai", "chatgpt", "muse", "tiktok", "instagram", "facebook", "twitter", "twimg", "fbcdn", "gemini", "grok", "perplexity", "reddit", "discord", "paypal", "netflix", "spotify", "linkedin", "whatsapp", "telegram"];
